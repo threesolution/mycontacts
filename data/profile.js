@@ -7,8 +7,8 @@ window.PROFILE_DATA = {
     siteTitle: "梁榮恩 William Leung｜NFC 數位名片",
     brandName: "mycontacts",
     publicUrl: "https://threesolution.github.io/mycontacts/",
-    // 若日後有個人照片，將圖片放入 assets/images/avatar.jpg 並把下方 null 改為 "assets/images/avatar.jpg"
-    avatarUrl: null,
+    // 個人大頭貼照片
+    avatarUrl: "assets/images/avatar.jpg",
     // 若日後有自訂封面圖，將圖片放入 assets/images/cover.jpg 並把下方 null 改為 "assets/images/cover.jpg"
     coverUrl: null
   },
