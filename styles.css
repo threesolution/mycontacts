@@ -669,7 +669,7 @@ button {
 /* 6. 社群平台圓形圖示列 */
 .socials-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -679,7 +679,10 @@ button {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 12px 8px;
+  width: 100%;
+  min-width: 0;
+  min-height: 104px;
+  padding: 12px 6px;
   border-radius: 16px;
   background: var(--sky-50);
   border: 1px solid var(--border);
