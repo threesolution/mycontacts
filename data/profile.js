@@ -33,18 +33,7 @@ window.PROFILE_DATA = {
     lineId: "astrologicalwilliam",
     lineUrl: "https://line.me/ti/p/~astrologicalwilliam",
     email: "astrologicalwilliam@hotmail.com",
-    websites: [
-      {
-        label: "澳門雷諾曼典藏站",
-        display: "threesolution.github.io/macau-lenormand",
-        url: "https://threesolution.github.io/macau-lenormand/"
-      },
-      {
-        label: "著作｜西洋占星擇日全書（博客來）",
-        display: "books.com.tw · 大樹林出版",
-        url: "https://www.books.com.tw/products/0011055626?sloc=main"
-      }
-    ]
+    websites: []
   },
 
   featuredBook: {

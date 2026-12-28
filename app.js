@@ -226,15 +226,6 @@
         external: true
       });
     }
-    rows.push({
-      type: "link",
-      icon: ICONS.map,
-      label: "所在地 Location",
-      value: id.location,
-      hint: "地圖",
-      href: id.mapsUrl,
-      external: true
-    });
 
     for (const row of rows) {
       const li = document.createElement("li");
