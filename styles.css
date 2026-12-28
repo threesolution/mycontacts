@@ -710,10 +710,17 @@ button {
 
 .social-circle.brand-line { background: linear-gradient(135deg, #06C755, #05A948); }
 .social-circle.brand-wechat { background: linear-gradient(135deg, #07C160, #069E4E); }
+.social-circle.brand-wechat_oa { background: linear-gradient(135deg, #07C160, #059669); }
+.social-circle.brand-wechat_channels { background: linear-gradient(135deg, #F59E0B, #EA580C); }
+.social-circle.brand-facebook { background: linear-gradient(135deg, #1877F2, #0284C7); }
+.social-circle.brand-vocus { background: linear-gradient(135deg, #0EA5E9, #2563EB); }
+.social-circle.brand-bilibili { background: linear-gradient(135deg, #00A1D6, #38BDF8); }
 .social-circle.brand-instagram { background: linear-gradient(135deg, #0284C7, #38BDF8); }
 .social-circle.brand-threads { background: linear-gradient(135deg, #0C4A6E, #0284C7); }
-.social-circle.brand-xiaohongshu { background: linear-gradient(135deg, #0369A1, #0EA5E9); }
-.social-circle.brand-youtube { background: linear-gradient(135deg, #0284C7, #0369A1); }
+.social-circle.brand-xiaohongshu { background: linear-gradient(135deg, #FF2442, #E11D48); }
+.social-circle.brand-youtube { background: linear-gradient(135deg, #EF4444, #DC2626); }
+.social-circle.brand-douyin { background: linear-gradient(135deg, #0F172A, #0284C7); }
+.social-circle.brand-tiktok { background: linear-gradient(135deg, #1E293B, #0EA5E9); }
 
 .social-name {
   font-size: 0.8rem;

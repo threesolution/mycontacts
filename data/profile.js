@@ -56,18 +56,25 @@ window.PROFILE_DATA = {
 
   socials: [
     {
-      id: "line",
-      name: "LINE",
-      handle: "astrologicalwilliam",
-      url: "https://line.me/ti/p/~astrologicalwilliam",
+      id: "youtube",
+      name: "YouTube",
+      handle: "@梁榮恩LiangRongEn",
+      url: "https://www.youtube.com/@%E6%A2%81%E6%A6%AE%E6%81%A9LiangRongEn",
       action: "link"
     },
     {
-      id: "wechat",
-      name: "微信",
-      handle: "astrologicalwilliam",
-      copyText: "astrologicalwilliam",
-      action: "copy"
+      id: "vocus",
+      name: "方格子",
+      handle: "梁榮恩的占星工房",
+      url: "https://vocus.cc/user/@astrologicalwilliam",
+      action: "link"
+    },
+    {
+      id: "facebook",
+      name: "FB 專頁",
+      handle: "聽海恩言",
+      url: "https://www.facebook.com/105512788714217",
+      action: "link"
     },
     {
       id: "instagram",
@@ -86,15 +93,50 @@ window.PROFILE_DATA = {
     {
       id: "xiaohongshu",
       name: "小紅書",
-      handle: "@梁榮恩的占星工房",
-      copyText: "梁榮恩的占星工房",
+      handle: "95169866054",
+      copyText: "95169866054",
       action: "copy"
     },
     {
-      id: "youtube",
-      name: "YouTube",
-      handle: "梁榮恩的占星工房",
-      url: "https://www.youtube.com/results?search_query=%E6%A2%81%E6%A6%AE%E6%81%A9%E7%9A%84%E5%8D%A0%E6%98%9F%E5%B7%A5%E6%88%BF",
+      id: "wechat_oa",
+      name: "微信公眾號",
+      handle: "梁榮恩占星",
+      copyText: "梁榮恩占星",
+      action: "copy"
+    },
+    {
+      id: "wechat_channels",
+      name: "微信視頻號",
+      handle: "梁榮恩",
+      copyText: "梁榮恩",
+      action: "copy"
+    },
+    {
+      id: "bilibili",
+      name: "Bilibili",
+      handle: "海恩占星",
+      url: "https://search.bilibili.com/upuser?keyword=%E6%B5%B7%E6%81%A9%E5%8D%A0%E6%98%9F",
+      action: "link"
+    },
+    {
+      id: "douyin",
+      name: "抖音",
+      handle: "astrologywilliam",
+      copyText: "astrologywilliam",
+      action: "copy"
+    },
+    {
+      id: "tiktok",
+      name: "TikTok",
+      handle: "@user6159436201326",
+      url: "https://www.tiktok.com/@user6159436201326",
+      action: "link"
+    },
+    {
+      id: "line",
+      name: "LINE",
+      handle: "astrologicalwilliam",
+      url: "https://line.me/ti/p/~astrologicalwilliam",
       action: "link"
     }
   ],
