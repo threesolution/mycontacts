@@ -160,8 +160,11 @@
       primaryContactLabel.textContent = t("一鍵撥號");
     } else {
       primaryContactBtn.href = c.lineUrl;
-      primaryContactLabel.textContent = t("加 LINE 聯繫");
+      primaryContactLabel.textContent = t("加 LINE");
     }
+
+    const wechatModalId = document.getElementById("wechatModalId");
+    if (wechatModalId) wechatModalId.textContent = c.wechatId;
 
     // 3. Contact list
     const contactList = document.getElementById("contactList");
@@ -443,6 +446,18 @@
     lightboxModal.hidden = true;
   }
 
+  /* ---------- 加微信 Modal ---------- */
+  const wechatModal = document.getElementById("wechatModal");
+
+  function openWechatModal() {
+    copyText(data.contact.wechatId, `已複製微信號：${data.contact.wechatId}`);
+    wechatModal.hidden = false;
+  }
+
+  function closeWechatModal() {
+    wechatModal.hidden = true;
+  }
+
   /* ---------- 分享按鈕 ---------- */
   async function handleShare() {
     const shareUrl = getShareUrl();
@@ -470,6 +485,14 @@
   /* ---------- 事件綁定 ---------- */
   document.getElementById("saveVcfBtn").addEventListener("click", downloadVCard);
   document.getElementById("dockSaveBtn").addEventListener("click", downloadVCard);
+  document.getElementById("addWechatBtn").addEventListener("click", openWechatModal);
+  document.getElementById("wechatCloseBtn").addEventListener("click", closeWechatModal);
+  wechatModal.addEventListener("click", (e) => {
+    if (e.target === wechatModal) closeWechatModal();
+  });
+  document.getElementById("wechatCopyAgainBtn").addEventListener("click", () => {
+    copyText(data.contact.wechatId, `已複製微信號：${data.contact.wechatId}`);
+  });
   document.getElementById("shareBtn").addEventListener("click", handleShare);
 
   document.getElementById("qrOpenBtn").addEventListener("click", openQrModal);
@@ -491,6 +514,7 @@
     if (e.key === "Escape") {
       closeQrModal();
       closeLightbox();
+      closeWechatModal();
     }
   });
 
