@@ -128,8 +128,8 @@ window.PROFILE_DATA = {
     {
       id: "tiktok",
       name: "TikTok",
-      handle: "@user6159436201326",
-      url: "https://www.tiktok.com/@user6159436201326",
+      handle: "@liangrongenastrology",
+      url: "https://www.tiktok.com/@liangrongenastrology",
       action: "link"
     },
     {
