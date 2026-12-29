@@ -134,10 +134,12 @@ button {
   align-items: center;
   gap: 5px;
   height: 34px;
-  padding: 0 12px;
+  padding: 0 10px;
   border-radius: var(--radius-pill);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -1132,4 +1134,71 @@ button {
   .socials-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+}
+
+/* 一對一諮詢預約指南 */
+.consult-note {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--sky-50);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sky-900);
+  line-height: 1.5;
+}
+
+.consult-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.consult-card {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(7, 89, 133, 0.04);
+}
+
+.consult-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--sky-100);
+  color: var(--sky-800);
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.consult-title {
+  margin: 0 0 4px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.consult-desc {
+  margin: 0 0 6px;
+  font-size: 0.81rem;
+  color: var(--ink-700);
+  line-height: 1.55;
+}
+
+.consult-prep {
+  margin: 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--sky-700);
+}
+
+.consult-copy-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 11px 14px;
+  font-size: 0.86rem;
 }

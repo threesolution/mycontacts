@@ -173,6 +173,39 @@
     const wechatModalId = document.getElementById("wechatModalId");
     if (wechatModalId) wechatModalId.textContent = c.wechatId;
 
+    // 2.5 Consultation Guide
+    const consultSection = document.getElementById("consultSection");
+    if (consultSection && data.consultations) {
+      const con = data.consultations;
+      const cardsHtml = con.items
+        .map(
+          (item) => `
+          <div class="consult-card">
+            <span class="consult-badge">${t(item.badge)}</span>
+            <h3 class="consult-title">${t(item.title)}</h3>
+            <p class="consult-desc">${t(item.desc)}</p>
+            <p class="consult-prep">${t(item.prep)}</p>
+          </div>
+        `
+        )
+        .join("");
+
+      consultSection.innerHTML = `
+        <p class="consult-note">${t(con.note)}</p>
+        <div class="consult-list">${cardsHtml}</div>
+        <button type="button" class="cta-btn cta-secondary consult-copy-btn" id="copyConsultTemplateBtn">
+          <span>${t(con.templateBtnLabel)}</span>
+        </button>
+      `;
+
+      const copyConsultBtn = document.getElementById("copyConsultTemplateBtn");
+      if (copyConsultBtn) {
+        copyConsultBtn.addEventListener("click", () => {
+          copyText(t(con.templateText), "已複製預約訊息範本，貼上 LINE／微信即可諮詢");
+        });
+      }
+    }
+
     // 3. Contact list
     const contactList = document.getElementById("contactList");
     contactList.innerHTML = "";
